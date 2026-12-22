@@ -12,7 +12,17 @@ struct AllContactsView: View {
     
     @Environment(ContactViewModel.self) private var viewModel
     @Environment(\.modelContext) private var modelContext
-    @Query private var contacts: [Contact]
+    
+//    let predicate = #Predicate<Contact> {
+//        $0.birthday != nil
+//    }
+//    let sortDescriptor = SortDescriptor(\Contact.firstName, order: .forward)
+//    
+//    @Query(filter: predicate) private var contacts: [Contact]
+    
+    @Query(sort: \Contact.firstName, order: .forward) private var contacts: [Contact]
+    
+    @Query private var phones: [PhoneEntry]
     
     @State private var showingAddContact = false
     

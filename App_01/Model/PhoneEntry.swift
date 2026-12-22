@@ -9,6 +9,8 @@ import SwiftData
 // Phone Entry = Phone number + Tag?
 @Model
 class PhoneEntry: Identifiable, Equatable{
+    
+    @Attribute(.unique)
     private(set) var id: UUID
     var number: String
     var tagID: UUID?

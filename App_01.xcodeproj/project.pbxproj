@@ -6,6 +6,11 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		690A53D930D2CF100032F5F3 /* AXFormFields in Frameworks */ = {isa = PBXBuildFile; productRef = 690A53D830D2CF100032F5F3 /* AXFormFields */; };
+		690A548030D3AB550032F5F3 /* AXFormFieldsTestingIDs in Frameworks */ = {isa = PBXBuildFile; productRef = 690A547F30D3AB550032F5F3 /* AXFormFieldsTestingIDs */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		6923ED82308B3D3C00496A97 /* App_01.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App_01.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -22,15 +27,25 @@
 		6923ED7F308B3D3C00496A97 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				690A548030D3AB550032F5F3 /* AXFormFieldsTestingIDs in Frameworks */,
+				690A53D930D2CF100032F5F3 /* AXFormFields in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		690A547E30D3AB4E0032F5F3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		6923ED79308B3D3C00496A97 = {
 			isa = PBXGroup;
 			children = (
 				6923ED84308B3D3C00496A97 /* App_01 */,
+				690A547E30D3AB4E0032F5F3 /* Frameworks */,
 				6923ED83308B3D3C00496A97 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -60,6 +75,10 @@
 				6923ED84308B3D3C00496A97 /* App_01 */,
 			);
 			name = App_01;
+			packageProductDependencies = (
+				690A53D830D2CF100032F5F3 /* AXFormFields */,
+				690A547F30D3AB550032F5F3 /* AXFormFieldsTestingIDs */,
+			);
 			productName = App_01;
 			productReference = 6923ED82308B3D3C00496A97 /* App_01.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +107,9 @@
 			);
 			mainGroup = 6923ED79308B3D3C00496A97;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				690A53D730D2CF100032F5F3 /* XCRemoteSwiftPackageReference "AXFormFields" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 6923ED83308B3D3C00496A97 /* Products */;
 			projectDirPath = "";
@@ -322,6 +344,32 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		690A53D730D2CF100032F5F3 /* XCRemoteSwiftPackageReference "AXFormFields" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://zrepository.zohocorpcloud.in/zohocorp/AppX/Components/iOS/UI/AXForms/AXFormFields.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+			traits = (
+			);
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		690A53D830D2CF100032F5F3 /* AXFormFields */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 690A53D730D2CF100032F5F3 /* XCRemoteSwiftPackageReference "AXFormFields" */;
+			productName = AXFormFields;
+		};
+		690A547F30D3AB550032F5F3 /* AXFormFieldsTestingIDs */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 690A53D730D2CF100032F5F3 /* XCRemoteSwiftPackageReference "AXFormFields" */;
+			productName = AXFormFieldsTestingIDs;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6923ED7A308B3D3C00496A97 /* Project object */;
 	validationLevel = 1;

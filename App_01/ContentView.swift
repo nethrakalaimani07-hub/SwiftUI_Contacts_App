@@ -15,6 +15,7 @@ struct ContentView: View {
         case all
         case favourites
         case settings
+        case login
     }
 
     @State private var selectedTab: AppTab = .all
@@ -22,6 +23,7 @@ struct ContentView: View {
     @State private var allTabID = UUID()
     @State private var favouritesTabID = UUID()
     @State private var settingsTabID = UUID()
+    @State private var loginTabID = UUID()
 
     @AppStorage("selectedTheme") private var selectedThemeRawValue: String = AppTheme.classic.rawValue
 
@@ -53,6 +55,14 @@ struct ContentView: View {
                 .id(settingsTabID)
             }
             
+            Tab("Login", systemImage: "rectangle.portrait.and.arrow.right", value: AppTab.login) {
+                NavigationStack {
+                    LoginTabView()
+                }
+                .tint(Color.appPrimary)
+                .id(loginTabID)
+            }
+            
         }
         .tabBarMinimizeBehavior(.never)
         .tint(Color.appPrimary)
@@ -65,6 +75,8 @@ struct ContentView: View {
                 favouritesTabID = UUID()
             case .settings:
                 settingsTabID = UUID()
+            case .login:
+                loginTabID = UUID()
             }
         }
     }

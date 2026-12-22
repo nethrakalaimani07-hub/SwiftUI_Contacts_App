@@ -10,11 +10,14 @@ import SwiftData
 
 @Model
 class Contact: Identifiable {
+    
+    @Attribute(.unique)
     private(set) var id: UUID
     var firstName: String
     var lastName: String?
     var email: String?
 
+    @Relationship(deleteRule: .cascade)
     var phoneEntries: [PhoneEntry] = []
 
     // Details

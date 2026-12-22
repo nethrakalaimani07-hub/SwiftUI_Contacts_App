@@ -10,6 +10,8 @@ import SwiftData
 
 @Model
 class ContactTag: Identifiable, Equatable, Hashable {
+    
+    @Attribute(.unique)
     private(set) var id: UUID
     var tagName: String
 
